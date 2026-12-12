@@ -2,12 +2,17 @@
 [![platform](https://img.shields.io/badge/platform-Android-yellow.svg)](https://www.android.com)
 [![API](https://img.shields.io/badge/API-24%2B-brightgreen.svg?style=plastic)](https://android-arsenal.com/api?level=24)
 [![](https://jitpack.io/v/hamidfathi1998/Digi-Permission.svg)](https://jitpack.io/#hamidfathi1998/Digi-Plot)
+<p align="left">
+ <a><img src="gif/Smartphones_displaying_financial…_5fa263ab.jpg"></a>
+</p>
 
+https://github.com/hamidfathi1998/Digi-Plot/blob/main/gif/Smartphones_displaying_financial%E2%80%A6_5fa263ab.jpg
 Introducing a versatile Chart Library meticulously crafted with Jetpack Compose, offering extensive customization options and robust gesture detection similar to the Trust Wallet app. This library supports multi-line charts, serving as a heartfelt creation for Android Developers, proudly crafted by Hamid Fathi. ❤️
 
-<p align="left">
+<p align="center">
  <a><img width="25%" height="420px"  src="gif/digi-plot.gif"></a>
 </p>
+
 
 
 # 💥 Setup
